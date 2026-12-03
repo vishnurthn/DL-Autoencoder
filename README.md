@@ -31,9 +31,6 @@ Visualization and Analysis
 
 ## PROGRAM
 
-### Name: Renick Fabian Rajesh
-
-### Register Number:212224230227
 
 ```python
 # Autoencoder for Image Denoising using PyTorch
